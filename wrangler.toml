@@ -1,6 +1,6 @@
 name = "plurk-hitokoto"
 main = "index.ts"
-compatibility_date = "2026-10-01"
+compatibility_date = "2026-12-16"
 compatibility_flags = ["nodejs_compat"]
 workers_dev = false
 send_metrics = false
